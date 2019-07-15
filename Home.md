@@ -1,1 +1,3 @@
-Welcome to the pubtest wiki!
+This is a test update.
+
+[File](./file.json)
